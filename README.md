@@ -13,7 +13,7 @@ Open http://localhost:3000.
 
 ## Personal assets
 
-Put your photos, Kolkata skyline, monument images, project screenshots and resume in `public/images/` and update the paths in `app/page.tsx`.
+
 
 ## GitHub
 
