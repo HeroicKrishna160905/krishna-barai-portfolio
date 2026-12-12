@@ -1,29 +1,12 @@
-# Krishna Barai — Portfolio
+# Krishna Barai Portfolio V2
 
-A research / engineering portfolio built with Next.js, TypeScript, Tailwind-style CSS, Framer Motion and Lucide icons.
+## Files changed
+- `app/page.tsx` — complete homepage redesign
+- `app/globals.css` — complete visual system / responsive layout
+- `public/images/kolkata.jpg` — user's Kolkata photograph
 
-## Run locally
-
-```bash
+## Run
 npm install
 npm run dev
-```
 
-Open http://localhost:3000.
-
-## Personal assets
-
-
-
-## GitHub
-
-Create a new GitHub repository, then:
-
-```bash
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
+Open http://localhost:3000
